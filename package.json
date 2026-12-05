@@ -1,0 +1,25 @@
+{
+  "name": "ecommerce-user-api-assignment-2",
+  "version": "1.0.0",
+  "private": true,
+  "author": "Abrar Hussain (Roll No. 9248336)",
+  "description": "PostgreSQL integration testing and GitHub Actions CI assignment",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": ["**/tests/**/*.test.js"]
+  }
+}
