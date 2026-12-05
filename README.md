@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+ 
 # E-commerce User API - Web Engineering Assignment 2
 
 [![Tests](https://github.com/YOUR-GITHUB-USERNAME/AbrarHussain-Web-Assignment-02/actions/workflows/test.yml/badge.svg)](https://github.com/YOUR-GITHUB-USERNAME/AbrarHussain-Web-Assignment-02/actions/workflows/test.yml)
@@ -8,7 +8,7 @@ An Express.js user-registration API with a real PostgreSQL integration test and 
 **Created by:** Abrar Hussain  
 **Roll No.:** 9248336
 
-> Before publishing, replace both occurrences of `YOUR-GITHUB-USERNAME` in the badge above with your GitHub username.
+
 
 ## Assignment requirements covered
 
@@ -59,8 +59,8 @@ The local default connection is:
 Host: localhost
 Port: 5432
 Database: ecommerce_test
-Username: postgres
-Password: 5432
+Username: username
+Password: password
 ```
 
 ## Clone and install
@@ -93,7 +93,7 @@ Copy-Item .env.example .env
 Then edit `.env` if your PostgreSQL connection details differ:
 
 ```env
-DATABASE_URL=postgresql://postgres:5432@localhost:5432/ecommerce_test
+DATABASE_URL=postgresql://username:password@localhost:5432/ecommerce_test
 ```
 
 `.env` is ignored by Git, so local credentials are never uploaded. `.env.example` is safe to commit and documents the required variable.
