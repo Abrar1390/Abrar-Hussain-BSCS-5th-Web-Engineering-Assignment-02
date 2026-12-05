@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # E-commerce User API - Web Engineering Assignment 2
 
 [![Tests](https://github.com/YOUR-GITHUB-USERNAME/AbrarHussain-Web-Assignment-02/actions/workflows/test.yml/badge.svg)](https://github.com/YOUR-GITHUB-USERNAME/AbrarHussain-Web-Assignment-02/actions/workflows/test.yml)
@@ -200,3 +201,6 @@ Success response: `201 Created`
 ```
 
 Missing required fields return `400 Bad Request`. Reusing an existing email returns `409 Conflict`.
+=======
+# Abrar-Hussain-BSCS-5th-Web-Engineering-Assignment-02
+>>>>>>> 3251ac2b7b74debf7eb1d681961222970590bf62
